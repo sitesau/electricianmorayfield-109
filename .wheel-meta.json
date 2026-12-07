@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1131,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-109",
+  "project": "electrical-services-morayfield-warranty-74b21f322fea78ce952f995",
+  "parent_t1_ref": "electricianmorayfield-154",
+  "node_role": "feeder",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrical services morayfield warranty",
+  "intended_url": "https://sites-e470-2.web.app/electrical-services-morayfield-warranty-74b21f322fea78ce952f995/",
+  "tier": "T2",
+  "writeback_nonce": "5eb30a9111fac155",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/electrical-services-morayfield-diy-vs-professional-0c475a211e9e/",
+      "anchor": "a guide to electrical services morayfield diy vs professional",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
